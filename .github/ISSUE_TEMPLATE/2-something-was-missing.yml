@@ -1,0 +1,38 @@
+name: My commercial needed something the skill cannot do
+description: A material, an effect or a kind of product
+labels: [enhancement]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: What is the product?
+      placeholder: A perfume bottle
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What was missing?
+      multiple: true
+      options:
+        - Liquid, foam, ice or steam
+        - Crusts, powder, heaps or things that break
+        - Sparkle and light spots from gems or glass
+        - A material that did not look right
+        - Ideas, camera work or editing
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Tell us more
+      description: What did you want to see? A picture helps, but everybody can see it here, so show nothing that is not public yet.
+  - type: dropdown
+    id: use
+    attributes:
+      label: What is the commercial for?
+      options:
+        - My own product
+        - A client
+        - Trying it out

@@ -1,0 +1,13 @@
+{
+  "name": "tvckit",
+  "description": "Product commercials in Blender, made by your coding agent from photos",
+  "owner": { "name": "TVCKit" },
+  "plugins": [
+    {
+      "name": "tvckit",
+      "source": "./",
+      "version": "5.0.0",
+      "description": "Turn product photos into a finished 3D product commercial in Blender, without image or video generation models"
+    }
+  ]
+}

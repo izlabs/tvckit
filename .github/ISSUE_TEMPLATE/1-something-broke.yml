@@ -1,0 +1,24 @@
+name: Something broke
+description: An error, a wrong result, or a step that never ends
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you ask for, and what did you get? If a script printed anything, paste its last lines, above all the line that starts with RESULT. Everybody can read this, so take out private folder names first.
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: Your machine
+      description: Version of the skill (in SKILL.md under Setting up), system, Blender version, graphics card if there is one, and your agent
+      placeholder: 5.0.0, Windows 11, Blender 5.3.1, RTX 3060, Claude Code
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: What did the self-test say?
+      description: The lines that start with FAIL, and the last line. Please leave out private file paths.
