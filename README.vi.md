@@ -177,3 +177,12 @@ python "$HOME\.claude\skills\product-tvc-blender\scripts\self_test.py"
 ```
 
 </details>
+
+## Biểu đồ số sao
+
+<a href="https://www.star-history.com/?type=date&repos=izlabs%2Ftvckit">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=izlabs/tvckit&type=date&theme=dark&legend=top-left">
+<img src="https://api.star-history.com/chart?repos=izlabs/tvckit&type=date&legend=top-left" width="640" alt="Biểu đồ số sao của TVCKit trên GitHub theo thời gian">
+</picture>
+</a>

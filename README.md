@@ -165,3 +165,12 @@ python "$HOME\.claude\skills\product-tvc-blender\scripts\self_test.py"
 ```
 
 </details>
+
+## Star history
+
+<a href="https://www.star-history.com/?type=date&repos=izlabs%2Ftvckit">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=izlabs/tvckit&type=date&theme=dark&legend=top-left">
+<img src="https://api.star-history.com/chart?repos=izlabs/tvckit&type=date&legend=top-left" width="640" alt="Chart: GitHub stars of TVCKit over time">
+</picture>
+</a>
